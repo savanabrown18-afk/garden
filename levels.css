@@ -1,0 +1,24 @@
+#level-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+#level-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+#level-2 .peas {
+  grid-column: 1 / -1;
+}
+
+#level-3 {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+}
+#level-3 .carrots {
+  grid-column: 1 / -1;
+}
+
+#level-4 {
+  display: grid;
+  grid-template-rows: ;
+}
